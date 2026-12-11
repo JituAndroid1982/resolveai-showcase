@@ -339,3 +339,30 @@ Developed as an AI-powered full-stack portfolio project.
 ---
 
 \<p align="center">   \<strong>ResolveAI — Making Customer Operations More Intelligent.\</strong> \</p>
+
+
+---
+
+# ResolveAI — Application Screenshots
+
+## Login
+![Login](login.png)
+
+## Dashboard
+![Dashboard](Dashboard1.png)
+
+![Dashboard Overview](Dashboard2.png)
+
+## AI Customer Conversations
+![Conversations](conversation.png)
+
+## Support Ticket Management
+![Support Tickets](Ticket.png)
+
+## Enterprise Knowledge Base
+![Knowledge Base](KnowledgeBase.png)
+
+![Knowledge Base Management](knowledgeBase2.png)
+
+## Order and Return Management
+![Orders and Returns](OrderAndReturn.png)
